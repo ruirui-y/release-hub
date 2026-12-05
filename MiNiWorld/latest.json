@@ -1,12 +1,12 @@
 {
-    "latest": "0.0.0",
-    "minimum": "0.0.0",
+    "latest": "1.0.0",
+    "minimum": "1.0.0",
     "url": "https://github.com/ruirui-y/release-hub/releases",
     "url_cn": "https://gitee.com/bai-maxifeng/release-hub/releases",
-    "notes": "待发布首个版本",
-    "published_at": "2026-11-16",
-    "exe": "",
-    "exe_cn": "",
-    "size": 0,
-    "sha256": ""
+    "notes": "首个正式版本：全新 QML 界面，设备管理、安装进度、中英文切换",
+    "published_at": "2026-12-05",
+    "exe": "https://github.com/ruirui-y/release-hub/releases/download/MiNiWorld-v1.0.0/MiniWorld_Setup_1.0.0.exe",
+    "exe_cn": "https://gitee.com/bai-maxifeng/release-hub/releases/download/MiNiWorld-v1.0.0/MiniWorld_Setup_1.0.0.exe",
+    "size": 43789495,
+    "sha256": "061631d7437b358d9965bdf0e8f8dfc104dbfe16a305764a4d9403760d429473"
 }
