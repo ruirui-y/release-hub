@@ -100,11 +100,13 @@ Green = online, red = offline. For a red dot, check: is the headset still on Wi-
 2. Click **Install**.
 3. The bar steps through: prepare → configure → uninstall old → push client → push game → done.
 
-![Install progress](docs/images/05-install.png)
+![Install page](docs/images/05-install.png)
 
-Do not unplug the cable or lock the headset during installation. The first install takes a few minutes; later installs only push what changed.
+Pick the map size on the Install tab, then click **Install** on the right. Do not unplug the cable or lock the headset during installation. The first install takes a few minutes; later installs only push what changed.
 
 ### 5.3 Rename a device
+
+![Device row](docs/images/08-device-row.png)
 
 Click the nickname on the card, press Enter to apply or Esc to cancel. **Renaming is blocked while the device is offline** and shows "Device offline, cannot rename".
 
