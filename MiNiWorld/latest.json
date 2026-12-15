@@ -3,7 +3,7 @@
     "minimum": "1.0.0",
     "url": "https://github.com/ruirui-y/release-hub/releases",
     "url_cn": "https://gitee.com/bai-maxifeng/release-hub/releases",
-    "notes": "全新 QML 客户端的首个正式版：连公网服务端，请求带序号不串包，断线自动重连，超时不再转圈",
+    "notes": "全新界面上线：设备管理更顺手，断线自动重连，出错有明确提示",
     "published_at": "2026-12-15",
     "exe": "https://github.com/ruirui-y/release-hub/releases/download/MiNiWorld-v1.0.0/MiniWorld_Setup_1.0.0.exe",
     "exe_cn": "https://gitee.com/bai-maxifeng/release-hub/releases/download/MiNiWorld-v1.0.0/MiniWorld_Setup_1.0.0.exe",
