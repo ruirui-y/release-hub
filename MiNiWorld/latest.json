@@ -1,12 +1,12 @@
 {
-    "latest": "1.0.1",
+    "latest": "1.0.3",
     "minimum": "1.0.0",
     "url": "https://github.com/ruirui-y/release-hub/releases",
     "url_cn": "https://gitee.com/bai-maxifeng/release-hub/releases",
-    "notes": "修复远程电脑上打开客户端一片空白的问题",
-    "published_at": "2026-12-17",
-    "exe": "https://github.com/ruirui-y/release-hub/releases/download/MiNiWorld-v1.0.1/MiniWorld_Setup_1.0.1.exe",
-    "exe_cn": "https://gitee.com/bai-maxifeng/release-hub/releases/download/MiNiWorld-v1.0.1/MiniWorld_Setup_1.0.1.exe",
-    "size": 45415011,
-    "sha256": "7ec58752b74b440e13ea34bb9f73e081457a903b6843f4de88bfe3d649daa292"
+    "notes": "被其他设备挤下线后会停在登录页，不再自己连回去反复顶号",
+    "published_at": "2026-12-24",
+    "exe": "https://github.com/ruirui-y/release-hub/releases/download/MiNiWorld-v1.0.3/MiniWorld_Setup_1.0.3.exe",
+    "exe_cn": "https://gitee.com/bai-maxifeng/release-hub/releases/download/MiNiWorld-v1.0.3/MiniWorld_Setup_1.0.3.exe",
+    "size": 45417536,
+    "sha256": "1E8F4FF18402D38AA566A26167D3BF560BECDE3B8D85C5AABEEA711F91C8C6D8"
 }
