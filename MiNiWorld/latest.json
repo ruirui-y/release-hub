@@ -1,12 +1,12 @@
 {
-    "latest": "1.0.3",
+    "latest": "1.0.2",
     "minimum": "1.0.0",
     "url": "https://github.com/ruirui-y/release-hub/releases",
     "url_cn": "https://gitee.com/bai-maxifeng/release-hub/releases",
     "notes": "被其他设备挤下线后会停在登录页，不再自己连回去反复顶号",
     "published_at": "2026-12-24",
-    "exe": "https://github.com/ruirui-y/release-hub/releases/download/MiNiWorld-v1.0.3/MiniWorld_Setup_1.0.3.exe",
-    "exe_cn": "https://gitee.com/bai-maxifeng/release-hub/releases/download/MiNiWorld-v1.0.3/MiniWorld_Setup_1.0.3.exe",
-    "size": 45417536,
-    "sha256": "1E8F4FF18402D38AA566A26167D3BF560BECDE3B8D85C5AABEEA711F91C8C6D8"
+    "exe": "https://github.com/ruirui-y/release-hub/releases/download/MiNiWorld-v1.0.2/MiniWorld_Setup_1.0.2.exe",
+    "exe_cn": "https://gitee.com/bai-maxifeng/release-hub/releases/download/MiNiWorld-v1.0.2/MiniWorld_Setup_1.0.2.exe",
+    "size": 45417141,
+    "sha256": "A448442C224320E80596569CA6E549E0B1C71BCE5D9DD91A66583BFAE3821587"
 }
